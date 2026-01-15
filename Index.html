@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aryan AI Freelancing</title>
+  <meta name="description" content="AI-powered freelancing: coding, UI design, captions, dialogues and AI video editing by Aryan." />
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family: 'Segoe UI', system-ui, -apple-system, "Helvetica Neue", Arial;}
+    body{background:#0b0c10;color:#fff;line-height:1.45}
+    header{background:#1f2833;padding:20px;text-align:center}
+    header h1{color:#66fcf1;font-size:32px}
+    nav{margin-top:10px}
+    nav a{color:#fff;text-decoration:none;margin:0 12px;font-size:18px}
+    nav a:hover{color:#66fcf1}
+    .hero{padding:60px 20px;text-align:center}
+    .hero h2{font-size:40px;color:#66fcf1}
+    .hero p{margin-top:15px;font-size:20px;color:#c5c6c7}
+    .btn{display:inline-block;margin-top:25px;padding:15px 35px;background:#66fcf1;color:#0b0c10;border-radius:30px;font-size:18px;text-decoration:none;font-weight:700}
+    .services{padding:50px 20px;text-align:center}
+    .services h2{font-size:36px;color:#66fcf1;margin-bottom:30px}
+    .service-box{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+    .card{background:#1f2833;padding:25px;border-radius:15px;transition:0.25s}
+    .card:hover{transform:scale(1.03);box-shadow:0 0 20px #66fcf1}
+    .card h3{color:#66fcf1;margin-bottom:12px}
+    .card p{color:#c5c6c7}
+    .contact{padding:50px 20px;background:#1f2833;text-align:center}
+    .contact h2{color:#66fcf1;margin-bottom:20px}
+    .contact form{display:flex;flex-direction:column;align-items:center}
+    .contact label{display:none}
+    .contact input,.contact textarea{width:90%;max-width:560px;padding:14px;margin:8px 0;border:none;border-radius:10px;font-size:15px}
+    .contact input:focus,.contact textarea:focus{outline:2px solid #66fcf1}
+    .contact button{padding:14px 40px;background:#66fcf1;border:none;border-radius:25px;font-size:18px;cursor:pointer;margin-top:10px}
+    footer{background:#0b0c10;text-align:center;padding:20px;color:#c5c6c7}
+    @media(min-width:900px){nav a{margin:0 18px}}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Aryan AI Freelancing</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>AI-powered freelancing services</h2>
+    <p>Fast, professional Coding, UI Design, Captions & Dialogues, and AI Video Editing.</p>
+    <a class="btn" href="#contact">Hire Me</a>
+  </section>
+
+  <section class="services" id="services">
+    <h2>My Services</h2>
+    <div class="service-box">
+      <div class="card">
+        <h3>💻 Coding</h3>
+        <p>Websites, apps, automation & AI tools built quickly and reliably.</p>
+      </div>
+      <div class="card">
+        <h3>🎨 UI Design</h3>
+        <p>Clean, modern UI for web, mobile, and social assets.</p>
+      </div>
+      <div class="card">
+        <h3>✍ Caption & Dialogues</h3>
+        <p>Viral captions, marketing copy, and on-brand dialogues for reels.</p>
+      </div>
+      <div class="card">
+        <h3>🎬 AI Video Editing</h3>
+        <p>Shorts, reels, ads, and cinematic edits powered with AI tools.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+
+    <!-- OPTION A: Formspree (quickest). Replace YOUR_FORM_ID below with the ID you get from Formspree -->
+    <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" placeholder="Your name" required>
+      <label for="email">Your email</label>
+      <input id="email" name="email" type="email" placeholder="Your email" required>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" placeholder="Tell me about your project" required></textarea>
+      <!-- Optional hidden subject -->
+      <input type="hidden" name="_subject" value="New inquiry from website">
+      <button type="submit">Send Message</button>
+    </form>
+
+    <!--
+      OPTION B (alternative): Netlify Forms
+      If you deploy to Netlify and prefer handling submissions there, replace the <form> above with:
+      <form name="contact" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="contact" />
+        ...fields...
+      </form>
+      No external service required; Netlify handles submissions and you get them in site dashboard.
+    -->
+
+  </section>
+
+  <footer>© 2026 Aryan AI Freelancing | Powered by AI</footer>
+
+</body>
+</html>
